@@ -12,6 +12,8 @@ bash <(curl -fsSL https://github.com/Northvale-Software/Server-Bootstrap/raw/mai
 
 命令会下载 `main` 分支的最新代码并打开菜单。选好任务后按 Enter 查看清单，按 Y 确认执行。按 Q 退出，临时下载的文件会自动清理。
 
+[查看 Debian 12 一键启动和首次安装测试记录](tests/debian-12-quickstart.md)
+
 ## 在 Ubuntu 或 Debian 上使用
 
 保留项目的 `lib/` 目录，在项目目录的交互式终端中运行 `./install.sh`。建议用自己的账号启动，系统级操作需要 root 或相应的 sudo 权限。
