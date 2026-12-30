@@ -7,7 +7,7 @@
 在 Ubuntu 或 Debian 的 Bash 终端中复制并执行下面这一行。系统需已安装 `curl`、`tar` 和 `ca-certificates`。
 
 ```bash
-(set -o pipefail && d=$(mktemp -d) && trap 'rm -rf -- "$d"' EXIT && curl -fsSL https://codeload.github.com/Northvale-Software/Server-Bootstrap/tar.gz/refs/heads/main | tar -xzC "$d" --strip-components=1 && bash "$d/install.sh")
+bash <(curl -fsSL https://github.com/Northvale-Software/Server-Bootstrap/raw/main/run.sh)
 ```
 
 命令会下载 `main` 分支的最新代码并打开菜单。选好任务后按 Enter 查看清单，按 Y 确认执行。按 Q 退出，临时下载的文件会自动清理。
